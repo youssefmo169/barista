@@ -1,0 +1,5 @@
+{
+  "name": "BaristaPro POS",
+  "description": "A professional Point of Sale system for coffee shops with inventory tracking, multi-role login, and detailed reporting.",
+  "requestFramePermissions": []
+}
